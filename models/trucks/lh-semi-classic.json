@@ -1,0 +1,193 @@
+{
+  "id": "lh-semi-classic",
+  "name": "LH Classic Semi",
+  "units": "meters",
+  "parts": [
+    {
+      "name": "cab",
+      "shape": "box",
+      "size": [
+        2.5,
+        2.2,
+        2.2
+      ],
+      "pos": [
+        0,
+        1.7000000000000002,
+        2.0
+      ],
+      "material": "paint"
+    },
+    {
+      "name": "hood",
+      "shape": "box",
+      "size": [
+        2.3,
+        1.0,
+        2.5
+      ],
+      "pos": [
+        0,
+        1.15,
+        3.55
+      ],
+      "material": "paint"
+    },
+    {
+      "name": "glass",
+      "shape": "box",
+      "size": [
+        2.3,
+        0.924,
+        0.1
+      ],
+      "pos": [
+        0,
+        2.3160000000000003,
+        3.12
+      ],
+      "material": "glass"
+    },
+    {
+      "name": "chassis",
+      "shape": "box",
+      "size": [
+        1.2,
+        0.35,
+        7.4
+      ],
+      "pos": [
+        0,
+        0.68,
+        0
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "fuelTankL",
+      "shape": "cylinder",
+      "radius": 0.36,
+      "length": 1.5,
+      "pos": [
+        -1.05,
+        0.72,
+        0.8
+      ],
+      "material": "chrome"
+    },
+    {
+      "name": "fuelTankR",
+      "shape": "cylinder",
+      "radius": 0.36,
+      "length": 1.5,
+      "pos": [
+        1.05,
+        0.72,
+        0.8
+      ],
+      "material": "chrome"
+    },
+    {
+      "name": "wheel0",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        -1.05,
+        0.53,
+        2.4
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel1",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        1.05,
+        0.53,
+        2.4
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel2",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        -1.05,
+        0.53,
+        -2.2
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel3",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        1.05,
+        0.53,
+        -2.2
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel4",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        -1.05,
+        0.53,
+        -0.9
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel5",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        1.05,
+        0.53,
+        -0.9
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "sleeper",
+      "shape": "box",
+      "size": [
+        2.5,
+        2.5,
+        1.8
+      ],
+      "pos": [
+        0,
+        1.85,
+        -0.35
+      ],
+      "material": "paint"
+    },
+    {
+      "name": "chromeVisor",
+      "shape": "box",
+      "size": [
+        2.55,
+        0.08,
+        0.6
+      ],
+      "pos": [
+        0,
+        2.82,
+        3.05
+      ],
+      "material": "chrome"
+    }
+  ]
+}

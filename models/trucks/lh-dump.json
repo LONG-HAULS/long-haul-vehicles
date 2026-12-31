@@ -1,0 +1,236 @@
+{
+  "id": "lh-dump",
+  "name": "LH Dump Truck",
+  "units": "meters",
+  "parts": [
+    {
+      "name": "cab",
+      "shape": "box",
+      "size": [
+        2.5,
+        2.2,
+        2.2
+      ],
+      "pos": [
+        0,
+        1.7000000000000002,
+        2.65
+      ],
+      "material": "paint"
+    },
+    {
+      "name": "hood",
+      "shape": "box",
+      "size": [
+        2.3,
+        1.0,
+        1.8
+      ],
+      "pos": [
+        0,
+        1.15,
+        3.2
+      ],
+      "material": "paint"
+    },
+    {
+      "name": "glass",
+      "shape": "box",
+      "size": [
+        2.3,
+        0.924,
+        0.1
+      ],
+      "pos": [
+        0,
+        2.3160000000000003,
+        3.77
+      ],
+      "material": "glass"
+    },
+    {
+      "name": "chassis",
+      "shape": "box",
+      "size": [
+        1.2,
+        0.35,
+        8.2
+      ],
+      "pos": [
+        0,
+        0.68,
+        0
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "fuelTankL",
+      "shape": "cylinder",
+      "radius": 0.36,
+      "length": 1.5,
+      "pos": [
+        -1.05,
+        0.72,
+        1.45
+      ],
+      "material": "chrome"
+    },
+    {
+      "name": "fuelTankR",
+      "shape": "cylinder",
+      "radius": 0.36,
+      "length": 1.5,
+      "pos": [
+        1.05,
+        0.72,
+        1.45
+      ],
+      "material": "chrome"
+    },
+    {
+      "name": "wheel0",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        -1.05,
+        0.53,
+        3.2
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel1",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        1.05,
+        0.53,
+        3.2
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel2",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        -1.05,
+        0.53,
+        -2.75
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel3",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        1.05,
+        0.53,
+        -2.75
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel4",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        -1.05,
+        0.53,
+        -1.45
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel5",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        1.05,
+        0.53,
+        -1.45
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "dumpBed",
+      "shape": "box",
+      "size": [
+        2.55,
+        1.45,
+        5.2
+      ],
+      "pos": [
+        0,
+        1.95,
+        -1.15
+      ],
+      "material": "paint"
+    },
+    {
+      "name": "dumpLoad",
+      "shape": "box",
+      "size": [
+        2.3,
+        0.42,
+        4.8
+      ],
+      "pos": [
+        0,
+        2.82,
+        -1.15
+      ],
+      "material": "dark"
+    },
+    {
+      "name": "tailgate",
+      "shape": "box",
+      "size": [
+        2.55,
+        1.55,
+        0.14
+      ],
+      "pos": [
+        0,
+        1.98,
+        -3.8
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "cabShield",
+      "shape": "box",
+      "size": [
+        2.55,
+        0.14,
+        1.25
+      ],
+      "pos": [
+        0,
+        3.0,
+        1.55
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "hydraulicRam",
+      "shape": "cylinder",
+      "radius": 0.16,
+      "length": 2.1,
+      "pos": [
+        0,
+        1.35,
+        0.7
+      ],
+      "material": "chrome",
+      "axis": "y"
+    }
+  ]
+}

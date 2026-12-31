@@ -1,0 +1,115 @@
+{
+  "id": "enclosed-cargo",
+  "name": "Enclosed Cargo 24ft",
+  "units": "meters",
+  "parts": [
+    {
+      "name": "body",
+      "shape": "box",
+      "size": [
+        2.45,
+        2.25,
+        7.3
+      ],
+      "pos": [
+        0,
+        1.85,
+        0
+      ],
+      "material": "trailer"
+    },
+    {
+      "name": "rearDoor",
+      "shape": "box",
+      "size": [
+        2.2,
+        2.0,
+        0.1
+      ],
+      "pos": [
+        0,
+        1.82,
+        -3.7
+      ],
+      "material": "dark"
+    },
+    {
+      "name": "tongue",
+      "shape": "box",
+      "size": [
+        0.28,
+        0.22,
+        1.6
+      ],
+      "pos": [
+        0,
+        0.62,
+        4.35
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "jack",
+      "shape": "box",
+      "size": [
+        0.14,
+        0.85,
+        0.14
+      ],
+      "pos": [
+        0,
+        0.45,
+        4.55
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "wheel0",
+      "shape": "cylinder",
+      "radius": 0.46,
+      "width": 0.34,
+      "pos": [
+        -0.95,
+        0.46,
+        -2.15
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel1",
+      "shape": "cylinder",
+      "radius": 0.46,
+      "width": 0.34,
+      "pos": [
+        0.95,
+        0.46,
+        -2.15
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel2",
+      "shape": "cylinder",
+      "radius": 0.46,
+      "width": 0.34,
+      "pos": [
+        -0.95,
+        0.46,
+        -1.05
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel3",
+      "shape": "cylinder",
+      "radius": 0.46,
+      "width": 0.34,
+      "pos": [
+        0.95,
+        0.46,
+        -1.05
+      ],
+      "material": "tire"
+    }
+  ]
+}

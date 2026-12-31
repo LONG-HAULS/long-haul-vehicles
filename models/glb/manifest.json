@@ -1,0 +1,189 @@
+{
+  "generatedBy": "tools/generate-glb.mjs",
+  "format": "glTF Binary (.glb) 2.0",
+  "units": "meters",
+  "trucks": [
+    {
+      "id": "lh-box-reefer",
+      "name": "LH Reefer Box Truck",
+      "file": "models/glb/trucks/lh-box-reefer.glb",
+      "bytes": 80884
+    },
+    {
+      "id": "lh-box",
+      "name": "LH Box Truck",
+      "file": "models/glb/trucks/lh-box.glb",
+      "bytes": 79500
+    },
+    {
+      "id": "lh-cement",
+      "name": "LH Cement Mixer",
+      "file": "models/glb/trucks/lh-cement.glb",
+      "bytes": 107132
+    },
+    {
+      "id": "lh-city",
+      "name": "LH City Mover",
+      "file": "models/glb/trucks/lh-city.glb",
+      "bytes": 104764
+    },
+    {
+      "id": "lh-day",
+      "name": "LH Day Runner",
+      "file": "models/glb/trucks/lh-day.glb",
+      "bytes": 104764
+    },
+    {
+      "id": "lh-dump",
+      "name": "LH Dump Truck",
+      "file": "models/glb/trucks/lh-dump.glb",
+      "bytes": 103804
+    },
+    {
+      "id": "lh-flat",
+      "name": "LH Flatbed Pro",
+      "file": "models/glb/trucks/lh-flat.glb",
+      "bytes": 106264
+    },
+    {
+      "id": "lh-garbage",
+      "name": "LH Garbage Truck",
+      "file": "models/glb/trucks/lh-garbage.glb",
+      "bytes": 100336
+    },
+    {
+      "id": "lh-heavy",
+      "name": "LH Heavy Haul",
+      "file": "models/glb/trucks/lh-heavy.glb",
+      "bytes": 106264
+    },
+    {
+      "id": "lh-pickup-dually",
+      "name": "LH Dually Pickup",
+      "file": "models/glb/trucks/lh-pickup-dually.glb",
+      "bytes": 94872
+    },
+    {
+      "id": "lh-pickup",
+      "name": "LH Lone Star Pickup",
+      "file": "models/glb/trucks/lh-pickup.glb",
+      "bytes": 72824
+    },
+    {
+      "id": "lh-ranch",
+      "name": "LH Ranch Hand",
+      "file": "models/glb/trucks/lh-ranch.glb",
+      "bytes": 104768
+    },
+    {
+      "id": "lh-semi-aero",
+      "name": "LH Aero Semi",
+      "file": "models/glb/trucks/lh-semi-aero.glb",
+      "bytes": 109996
+    },
+    {
+      "id": "lh-semi-classic",
+      "name": "LH Classic Semi",
+      "file": "models/glb/trucks/lh-semi-classic.glb",
+      "bytes": 107268
+    },
+    {
+      "id": "lh-sleeper",
+      "name": "LH Long Sleeper",
+      "file": "models/glb/trucks/lh-sleeper.glb",
+      "bytes": 106272
+    },
+    {
+      "id": "lh-stock",
+      "name": "LH Livestock",
+      "file": "models/glb/trucks/lh-stock.glb",
+      "bytes": 106264
+    },
+    {
+      "id": "lh-tank",
+      "name": "LH Tanker",
+      "file": "models/glb/trucks/lh-tank.glb",
+      "bytes": 104756
+    },
+    {
+      "id": "lh-tow-heavy",
+      "name": "LH Heavy Tow Truck",
+      "file": "models/glb/trucks/lh-tow-heavy.glb",
+      "bytes": 109260
+    },
+    {
+      "id": "lh-tow",
+      "name": "LH Tow Truck",
+      "file": "models/glb/trucks/lh-tow.glb",
+      "bytes": 91784
+    },
+    {
+      "id": "lh-utility",
+      "name": "LH Utility Truck",
+      "file": "models/glb/trucks/lh-utility.glb",
+      "bytes": 72792
+    }
+  ],
+  "trailers": [
+    {
+      "id": "car-hauler",
+      "name": "Car Hauler 36ft",
+      "file": "models/glb/trailers/car-hauler.glb",
+      "bytes": 68940
+    },
+    {
+      "id": "dry-van",
+      "name": "Dry Van 53ft",
+      "file": "models/glb/trailers/dry-van.glb",
+      "bytes": 92592
+    },
+    {
+      "id": "dump-trailer",
+      "name": "Dump Trailer 16ft",
+      "file": "models/glb/trailers/dump-trailer.glb",
+      "bytes": 70812
+    },
+    {
+      "id": "enclosed-cargo",
+      "name": "Enclosed Cargo 24ft",
+      "file": "models/glb/trailers/enclosed-cargo.glb",
+      "bytes": 75744
+    },
+    {
+      "id": "flatbed",
+      "name": "Flatbed 48ft",
+      "file": "models/glb/trailers/flatbed.glb",
+      "bytes": 74740
+    },
+    {
+      "id": "gooseneck-flatbed",
+      "name": "Gooseneck Flatbed 40ft",
+      "file": "models/glb/trailers/gooseneck-flatbed.glb",
+      "bytes": 77312
+    },
+    {
+      "id": "heavy-equipment",
+      "name": "Lowboy Heavy Equipment",
+      "file": "models/glb/trailers/heavy-equipment.glb",
+      "bytes": 55440
+    },
+    {
+      "id": "livestock",
+      "name": "Livestock Pot 53ft",
+      "file": "models/glb/trailers/livestock.glb",
+      "bytes": 88460
+    },
+    {
+      "id": "refrigerated",
+      "name": "Refrigerated 53ft",
+      "file": "models/glb/trailers/refrigerated.glb",
+      "bytes": 93964
+    },
+    {
+      "id": "tanker",
+      "name": "Tanker 7000gal",
+      "file": "models/glb/trailers/tanker.glb",
+      "bytes": 76540
+    }
+  ]
+}

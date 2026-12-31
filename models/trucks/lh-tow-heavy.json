@@ -1,0 +1,296 @@
+{
+  "id": "lh-tow-heavy",
+  "name": "LH Heavy Tow Truck",
+  "units": "meters",
+  "parts": [
+    {
+      "name": "cab",
+      "shape": "box",
+      "size": [
+        2.5,
+        2.2,
+        2.2
+      ],
+      "pos": [
+        0,
+        1.7000000000000002,
+        3.15
+      ],
+      "material": "paint"
+    },
+    {
+      "name": "hood",
+      "shape": "box",
+      "size": [
+        2.3,
+        1.0,
+        1.8
+      ],
+      "pos": [
+        0,
+        1.15,
+        3.2
+      ],
+      "material": "paint"
+    },
+    {
+      "name": "glass",
+      "shape": "box",
+      "size": [
+        2.3,
+        0.924,
+        0.1
+      ],
+      "pos": [
+        0,
+        2.3160000000000003,
+        4.27
+      ],
+      "material": "glass"
+    },
+    {
+      "name": "chassis",
+      "shape": "box",
+      "size": [
+        1.2,
+        0.35,
+        9.8
+      ],
+      "pos": [
+        0,
+        0.68,
+        0
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "fuelTankL",
+      "shape": "cylinder",
+      "radius": 0.36,
+      "length": 1.5,
+      "pos": [
+        -1.05,
+        0.72,
+        1.95
+      ],
+      "material": "chrome"
+    },
+    {
+      "name": "fuelTankR",
+      "shape": "cylinder",
+      "radius": 0.36,
+      "length": 1.5,
+      "pos": [
+        1.05,
+        0.72,
+        1.95
+      ],
+      "material": "chrome"
+    },
+    {
+      "name": "wheel0",
+      "shape": "cylinder",
+      "radius": 0.55,
+      "width": 0.4,
+      "pos": [
+        -1.05,
+        0.55,
+        3.8
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel1",
+      "shape": "cylinder",
+      "radius": 0.55,
+      "width": 0.4,
+      "pos": [
+        1.05,
+        0.55,
+        3.8
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel2",
+      "shape": "cylinder",
+      "radius": 0.55,
+      "width": 0.4,
+      "pos": [
+        -1.05,
+        0.55,
+        -3.4
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel3",
+      "shape": "cylinder",
+      "radius": 0.55,
+      "width": 0.4,
+      "pos": [
+        1.05,
+        0.55,
+        -3.4
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel4",
+      "shape": "cylinder",
+      "radius": 0.55,
+      "width": 0.4,
+      "pos": [
+        -1.05,
+        0.55,
+        -2.05
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel5",
+      "shape": "cylinder",
+      "radius": 0.55,
+      "width": 0.4,
+      "pos": [
+        1.05,
+        0.55,
+        -2.05
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wreckerBody",
+      "shape": "box",
+      "size": [
+        2.55,
+        1.35,
+        4.9
+      ],
+      "pos": [
+        0,
+        1.65,
+        -1.55
+      ],
+      "material": "paint"
+    },
+    {
+      "name": "boom",
+      "shape": "box",
+      "size": [
+        0.42,
+        0.42,
+        4.6
+      ],
+      "pos": [
+        0,
+        3.0,
+        -1.35
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "boomSupportL",
+      "shape": "box",
+      "size": [
+        0.2,
+        2.0,
+        0.2
+      ],
+      "pos": [
+        -0.85,
+        2.15,
+        0.45
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "boomSupportR",
+      "shape": "box",
+      "size": [
+        0.2,
+        2.0,
+        0.2
+      ],
+      "pos": [
+        0.85,
+        2.15,
+        0.45
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "lightBar",
+      "shape": "box",
+      "size": [
+        1.9,
+        0.18,
+        0.3
+      ],
+      "pos": [
+        0,
+        2.98,
+        3.15
+      ],
+      "material": "light"
+    },
+    {
+      "name": "outriggerL",
+      "shape": "box",
+      "size": [
+        1.15,
+        0.22,
+        0.35
+      ],
+      "pos": [
+        -1.65,
+        0.42,
+        -3.55
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "outriggerR",
+      "shape": "box",
+      "size": [
+        1.15,
+        0.22,
+        0.35
+      ],
+      "pos": [
+        1.65,
+        0.42,
+        -3.55
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "towCable",
+      "shape": "cylinder",
+      "radius": 0.045,
+      "length": 4.2,
+      "pos": [
+        0,
+        2.72,
+        -1.7
+      ],
+      "material": "dark",
+      "axis": "z"
+    },
+    {
+      "name": "hookBlock",
+      "shape": "box",
+      "size": [
+        0.42,
+        0.55,
+        0.42
+      ],
+      "pos": [
+        0,
+        2.25,
+        -3.8
+      ],
+      "material": "chrome"
+    }
+  ]
+}

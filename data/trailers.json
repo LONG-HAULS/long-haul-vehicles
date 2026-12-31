@@ -6,7 +6,8 @@
     "lengthFt": 53,
     "capacityLb": 45000,
     "price": 42000,
-    "level": 1
+    "level": 1,
+    "category": "Semi Trailer"
   },
   {
     "id": "refrigerated",
@@ -15,7 +16,8 @@
     "lengthFt": 53,
     "capacityLb": 43000,
     "price": 68000,
-    "level": 3
+    "level": 3,
+    "category": "Semi Trailer"
   },
   {
     "id": "flatbed",
@@ -24,7 +26,8 @@
     "lengthFt": 48,
     "capacityLb": 48000,
     "price": 38000,
-    "level": 2
+    "level": 2,
+    "category": "Semi Trailer"
   },
   {
     "id": "tanker",
@@ -33,7 +36,8 @@
     "lengthFt": 42,
     "capacityLb": 46000,
     "price": 92000,
-    "level": 4
+    "level": 4,
+    "category": "Semi Trailer"
   },
   {
     "id": "livestock",
@@ -42,7 +46,8 @@
     "lengthFt": 53,
     "capacityLb": 44000,
     "price": 76000,
-    "level": 6
+    "level": 6,
+    "category": "Semi Trailer"
   },
   {
     "id": "heavy-equipment",
@@ -51,6 +56,47 @@
     "lengthFt": 53,
     "capacityLb": 80000,
     "price": 118000,
-    "level": 10
+    "level": 10,
+    "category": "Semi Trailer"
+  },
+  {
+    "id": "gooseneck-flatbed",
+    "name": "Gooseneck Flatbed 40ft",
+    "category": "Pickup Trailer",
+    "cargo": "Equipment / hay",
+    "lengthFt": 40,
+    "capacityLb": 24000,
+    "price": 22000,
+    "level": 2
+  },
+  {
+    "id": "enclosed-cargo",
+    "name": "Enclosed Cargo 24ft",
+    "category": "Cargo Trailer",
+    "cargo": "Cars / tools",
+    "lengthFt": 24,
+    "capacityLb": 10000,
+    "price": 16000,
+    "level": 1
+  },
+  {
+    "id": "car-hauler",
+    "name": "Car Hauler 36ft",
+    "category": "Car Trailer",
+    "cargo": "Cars",
+    "lengthFt": 36,
+    "capacityLb": 14000,
+    "price": 28000,
+    "level": 3
+  },
+  {
+    "id": "dump-trailer",
+    "name": "Dump Trailer 16ft",
+    "category": "Dump Trailer",
+    "cargo": "Gravel / debris",
+    "lengthFt": 16,
+    "capacityLb": 14000,
+    "price": 14000,
+    "level": 1
   }
 ]

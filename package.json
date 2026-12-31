@@ -1,4 +1,10 @@
 {
- "name":"long-haul-vehicles","version":"1.0.0","type":"module","private":true,
- "scripts":{"test":"node tests/test.mjs"}
+ "name": "long-haul-vehicles",
+ "version": "1.1.0",
+ "type": "module",
+ "private": true,
+ "scripts": {
+  "test": "node tests/test.mjs",
+  "generate:glb": "node tools/generate-glb.mjs"
+ }
 }

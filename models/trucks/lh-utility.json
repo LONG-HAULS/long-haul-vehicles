@@ -1,0 +1,205 @@
+{
+  "id": "lh-utility",
+  "name": "LH Utility Truck",
+  "units": "meters",
+  "parts": [
+    {
+      "name": "cab",
+      "shape": "box",
+      "size": [
+        2.1,
+        1.35,
+        1.95
+      ],
+      "pos": [
+        0,
+        1.38,
+        1.75
+      ],
+      "material": "paint"
+    },
+    {
+      "name": "hood",
+      "shape": "box",
+      "size": [
+        2.0,
+        0.68,
+        1.45
+      ],
+      "pos": [
+        0,
+        1.12,
+        3.4
+      ],
+      "material": "paint"
+    },
+    {
+      "name": "glass",
+      "shape": "box",
+      "size": [
+        1.95,
+        0.68,
+        0.09
+      ],
+      "pos": [
+        0,
+        1.72,
+        2.75
+      ],
+      "material": "glass"
+    },
+    {
+      "name": "chassis",
+      "shape": "box",
+      "size": [
+        1.05,
+        0.3,
+        7.4
+      ],
+      "pos": [
+        0,
+        0.58,
+        0.25
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "serviceBody",
+      "shape": "box",
+      "size": [
+        2.25,
+        1.15,
+        3.6
+      ],
+      "pos": [
+        0,
+        1.28,
+        -1.25
+      ],
+      "material": "white"
+    },
+    {
+      "name": "toolboxL",
+      "shape": "box",
+      "size": [
+        0.42,
+        0.82,
+        3.25
+      ],
+      "pos": [
+        -1.08,
+        1.28,
+        -1.25
+      ],
+      "material": "chrome"
+    },
+    {
+      "name": "toolboxR",
+      "shape": "box",
+      "size": [
+        0.42,
+        0.82,
+        3.25
+      ],
+      "pos": [
+        1.08,
+        1.28,
+        -1.25
+      ],
+      "material": "chrome"
+    },
+    {
+      "name": "craneBase",
+      "shape": "box",
+      "size": [
+        0.55,
+        0.75,
+        0.55
+      ],
+      "pos": [
+        0.72,
+        2.15,
+        -2.65
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "craneBoom",
+      "shape": "box",
+      "size": [
+        0.24,
+        0.24,
+        2.5
+      ],
+      "pos": [
+        0.72,
+        2.85,
+        -1.75
+      ],
+      "material": "paint"
+    },
+    {
+      "name": "lightBar",
+      "shape": "box",
+      "size": [
+        1.55,
+        0.15,
+        0.26
+      ],
+      "pos": [
+        0,
+        2.18,
+        1.75
+      ],
+      "material": "light"
+    },
+    {
+      "name": "wheel0",
+      "shape": "cylinder",
+      "radius": 0.46,
+      "width": 0.36,
+      "pos": [
+        -0.92,
+        0.46,
+        2.95
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel1",
+      "shape": "cylinder",
+      "radius": 0.46,
+      "width": 0.36,
+      "pos": [
+        0.92,
+        0.46,
+        2.95
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel2",
+      "shape": "cylinder",
+      "radius": 0.46,
+      "width": 0.36,
+      "pos": [
+        -0.92,
+        0.46,
+        -2.25
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel3",
+      "shape": "cylinder",
+      "radius": 0.46,
+      "width": 0.36,
+      "pos": [
+        0.92,
+        0.46,
+        -2.25
+      ],
+      "material": "tire"
+    }
+  ]
+}

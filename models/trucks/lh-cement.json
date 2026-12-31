@@ -1,0 +1,234 @@
+{
+  "id": "lh-cement",
+  "name": "LH Cement Mixer",
+  "units": "meters",
+  "parts": [
+    {
+      "name": "cab",
+      "shape": "box",
+      "size": [
+        2.5,
+        2.2,
+        2.2
+      ],
+      "pos": [
+        0,
+        1.7000000000000002,
+        2.9
+      ],
+      "material": "paint"
+    },
+    {
+      "name": "hood",
+      "shape": "box",
+      "size": [
+        2.3,
+        1.0,
+        1.8
+      ],
+      "pos": [
+        0,
+        1.15,
+        3.2
+      ],
+      "material": "paint"
+    },
+    {
+      "name": "glass",
+      "shape": "box",
+      "size": [
+        2.3,
+        0.924,
+        0.1
+      ],
+      "pos": [
+        0,
+        2.3160000000000003,
+        4.02
+      ],
+      "material": "glass"
+    },
+    {
+      "name": "chassis",
+      "shape": "box",
+      "size": [
+        1.2,
+        0.35,
+        9.0
+      ],
+      "pos": [
+        0,
+        0.68,
+        0
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "fuelTankL",
+      "shape": "cylinder",
+      "radius": 0.36,
+      "length": 1.5,
+      "pos": [
+        -1.05,
+        0.72,
+        1.7
+      ],
+      "material": "chrome"
+    },
+    {
+      "name": "fuelTankR",
+      "shape": "cylinder",
+      "radius": 0.36,
+      "length": 1.5,
+      "pos": [
+        1.05,
+        0.72,
+        1.7
+      ],
+      "material": "chrome"
+    },
+    {
+      "name": "wheel0",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        -1.05,
+        0.53,
+        3.55
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel1",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        1.05,
+        0.53,
+        3.55
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel2",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        -1.05,
+        0.53,
+        -3.0
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel3",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        1.05,
+        0.53,
+        -3.0
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel4",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        -1.05,
+        0.53,
+        -1.7
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel5",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        1.05,
+        0.53,
+        -1.7
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "mixerDrum",
+      "shape": "cylinder",
+      "radius": 1.18,
+      "length": 4.9,
+      "pos": [
+        0,
+        2.15,
+        -1.15
+      ],
+      "material": "white",
+      "axis": "z"
+    },
+    {
+      "name": "drumStripe",
+      "shape": "cylinder",
+      "radius": 1.2,
+      "length": 0.5,
+      "pos": [
+        0,
+        2.15,
+        -0.4
+      ],
+      "material": "paint",
+      "axis": "z"
+    },
+    {
+      "name": "hopper",
+      "shape": "box",
+      "size": [
+        1.25,
+        0.8,
+        0.7
+      ],
+      "pos": [
+        0,
+        3.0,
+        -4.0
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "chute",
+      "shape": "box",
+      "size": [
+        0.42,
+        0.14,
+        2.3
+      ],
+      "pos": [
+        0,
+        2.15,
+        -4.85
+      ],
+      "material": "chrome"
+    },
+    {
+      "name": "waterTank",
+      "shape": "box",
+      "size": [
+        0.55,
+        0.75,
+        2.0
+      ],
+      "pos": [
+        -1.05,
+        1.05,
+        1.15
+      ],
+      "material": "chrome"
+    }
+  ]
+}

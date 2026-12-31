@@ -1,0 +1,145 @@
+{
+  "id": "car-hauler",
+  "name": "Car Hauler 36ft",
+  "units": "meters",
+  "parts": [
+    {
+      "name": "body",
+      "shape": "box",
+      "size": [
+        2.5,
+        0.2,
+        10.6
+      ],
+      "pos": [
+        0,
+        0.82,
+        0
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "upperDeck",
+      "shape": "box",
+      "size": [
+        2.45,
+        0.16,
+        8.6
+      ],
+      "pos": [
+        0,
+        2.15,
+        -0.5
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "rampL",
+      "shape": "box",
+      "size": [
+        0.85,
+        0.12,
+        2.4
+      ],
+      "pos": [
+        -0.62,
+        0.62,
+        -6.15
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "rampR",
+      "shape": "box",
+      "size": [
+        0.85,
+        0.12,
+        2.4
+      ],
+      "pos": [
+        0.62,
+        0.62,
+        -6.15
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "carLoad",
+      "shape": "box",
+      "size": [
+        1.8,
+        0.62,
+        4.2
+      ],
+      "pos": [
+        0,
+        1.28,
+        -1.6
+      ],
+      "material": "paint"
+    },
+    {
+      "name": "carCabin",
+      "shape": "box",
+      "size": [
+        1.65,
+        0.55,
+        2.0
+      ],
+      "pos": [
+        0,
+        1.85,
+        -1.7
+      ],
+      "material": "glass"
+    },
+    {
+      "name": "wheel0",
+      "shape": "cylinder",
+      "radius": 0.46,
+      "width": 0.34,
+      "pos": [
+        -0.95,
+        0.46,
+        -4.15
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel1",
+      "shape": "cylinder",
+      "radius": 0.46,
+      "width": 0.34,
+      "pos": [
+        0.95,
+        0.46,
+        -4.15
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel2",
+      "shape": "cylinder",
+      "radius": 0.46,
+      "width": 0.34,
+      "pos": [
+        -0.95,
+        0.46,
+        -2.95
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel3",
+      "shape": "cylinder",
+      "radius": 0.46,
+      "width": 0.34,
+      "pos": [
+        0.95,
+        0.46,
+        -2.95
+      ],
+      "material": "tire"
+    }
+  ]
+}

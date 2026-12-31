@@ -1,0 +1,242 @@
+{
+  "id": "lh-tow",
+  "name": "LH Tow Truck",
+  "units": "meters",
+  "parts": [
+    {
+      "name": "cab",
+      "shape": "box",
+      "size": [
+        2.3,
+        1.9,
+        1.8
+      ],
+      "pos": [
+        0,
+        1.5499999999999998,
+        2.7
+      ],
+      "material": "paint"
+    },
+    {
+      "name": "hood",
+      "shape": "box",
+      "size": [
+        2.0999999999999996,
+        1.0,
+        1.25
+      ],
+      "pos": [
+        0,
+        1.15,
+        4.2
+      ],
+      "material": "paint"
+    },
+    {
+      "name": "glass",
+      "shape": "box",
+      "size": [
+        2.0999999999999996,
+        0.7979999999999999,
+        0.1
+      ],
+      "pos": [
+        0,
+        2.082,
+        3.62
+      ],
+      "material": "glass"
+    },
+    {
+      "name": "chassis",
+      "shape": "box",
+      "size": [
+        1.2,
+        0.35,
+        8.8
+      ],
+      "pos": [
+        0,
+        0.68,
+        0
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "fuelTankL",
+      "shape": "cylinder",
+      "radius": 0.36,
+      "length": 1.5,
+      "pos": [
+        -1.05,
+        0.72,
+        1.5000000000000002
+      ],
+      "material": "chrome"
+    },
+    {
+      "name": "fuelTankR",
+      "shape": "cylinder",
+      "radius": 0.36,
+      "length": 1.5,
+      "pos": [
+        1.05,
+        0.72,
+        1.5000000000000002
+      ],
+      "material": "chrome"
+    },
+    {
+      "name": "wheel0",
+      "shape": "cylinder",
+      "radius": 0.5,
+      "width": 0.4,
+      "pos": [
+        -1.05,
+        0.5,
+        3.4
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel1",
+      "shape": "cylinder",
+      "radius": 0.5,
+      "width": 0.4,
+      "pos": [
+        1.05,
+        0.5,
+        3.4
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel2",
+      "shape": "cylinder",
+      "radius": 0.5,
+      "width": 0.4,
+      "pos": [
+        -1.05,
+        0.5,
+        -2.9
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel3",
+      "shape": "cylinder",
+      "radius": 0.5,
+      "width": 0.4,
+      "pos": [
+        1.05,
+        0.5,
+        -2.9
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "rollbackBed",
+      "shape": "box",
+      "size": [
+        2.5,
+        0.18,
+        5.9
+      ],
+      "pos": [
+        0,
+        1.12,
+        -1.15
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "towBoom",
+      "shape": "box",
+      "size": [
+        0.32,
+        0.32,
+        1.7
+      ],
+      "pos": [
+        0,
+        1.85,
+        1.15
+      ],
+      "material": "paint"
+    },
+    {
+      "name": "lightBar",
+      "shape": "box",
+      "size": [
+        1.7,
+        0.16,
+        0.28
+      ],
+      "pos": [
+        0,
+        2.72,
+        2.7
+      ],
+      "material": "light"
+    },
+    {
+      "name": "wheelLift",
+      "shape": "box",
+      "size": [
+        1.5,
+        0.18,
+        0.8
+      ],
+      "pos": [
+        0,
+        0.55,
+        -4.45
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "towCable",
+      "shape": "cylinder",
+      "radius": 0.035,
+      "length": 3.8,
+      "pos": [
+        0,
+        1.55,
+        -0.7
+      ],
+      "material": "dark",
+      "axis": "z"
+    },
+    {
+      "name": "toolboxL",
+      "shape": "box",
+      "size": [
+        0.45,
+        0.62,
+        1.4
+      ],
+      "pos": [
+        -1.08,
+        0.78,
+        1.35
+      ],
+      "material": "chrome"
+    },
+    {
+      "name": "toolboxR",
+      "shape": "box",
+      "size": [
+        0.45,
+        0.62,
+        1.4
+      ],
+      "pos": [
+        1.08,
+        0.78,
+        1.35
+      ],
+      "material": "chrome"
+    }
+  ]
+}

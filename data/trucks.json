@@ -17,7 +17,13 @@
       "tanker",
       "flatbed"
     ],
-    "desc": "Light, quick city and regional work."
+    "desc": "Light, quick city and regional work.",
+    "category": "Semi Truck",
+    "bodyType": "Tractor",
+    "drive": "6x4",
+    "seats": 2,
+    "payloadLb": 0,
+    "towCapacityLb": 80000
   },
   {
     "id": "lh-sleeper",
@@ -37,7 +43,13 @@
       "refrigerated",
       "flatbed"
     ],
-    "desc": "Cross-country comfort, cold cargo."
+    "desc": "Cross-country comfort, cold cargo.",
+    "category": "Semi Truck",
+    "bodyType": "Tractor",
+    "drive": "6x4",
+    "seats": 2,
+    "payloadLb": 0,
+    "towCapacityLb": 80000
   },
   {
     "id": "lh-flat",
@@ -56,7 +68,13 @@
       "flatbed",
       "heavy-equipment"
     ],
-    "desc": "Steel, lumber and machinery."
+    "desc": "Steel, lumber and machinery.",
+    "category": "Semi Truck",
+    "bodyType": "Tractor",
+    "drive": "6x4",
+    "seats": 2,
+    "payloadLb": 0,
+    "towCapacityLb": 80000
   },
   {
     "id": "lh-tank",
@@ -75,7 +93,13 @@
       "tanker",
       "dry-van"
     ],
-    "desc": "Fuel and liquid bulk."
+    "desc": "Fuel and liquid bulk.",
+    "category": "Semi Truck",
+    "bodyType": "Tractor",
+    "drive": "6x4",
+    "seats": 2,
+    "payloadLb": 0,
+    "towCapacityLb": 80000
   },
   {
     "id": "lh-stock",
@@ -94,7 +118,13 @@
       "livestock",
       "dry-van"
     ],
-    "desc": "Cattle hauling, Texas style."
+    "desc": "Cattle hauling, Texas style.",
+    "category": "Semi Truck",
+    "bodyType": "Tractor",
+    "drive": "6x4",
+    "seats": 2,
+    "payloadLb": 0,
+    "towCapacityLb": 80000
   },
   {
     "id": "lh-heavy",
@@ -113,7 +143,13 @@
       "heavy-equipment",
       "flatbed"
     ],
-    "desc": "Excavators and oversize loads."
+    "desc": "Excavators and oversize loads.",
+    "category": "Semi Truck",
+    "bodyType": "Tractor",
+    "drive": "6x4",
+    "seats": 2,
+    "payloadLb": 0,
+    "towCapacityLb": 80000
   },
   {
     "id": "lh-city",
@@ -131,7 +167,13 @@
     "trailers": [
       "dry-van"
     ],
-    "desc": "Tight docks and city delivery."
+    "desc": "Tight docks and city delivery.",
+    "category": "Semi Truck",
+    "bodyType": "Tractor",
+    "drive": "6x4",
+    "seats": 2,
+    "payloadLb": 0,
+    "towCapacityLb": 80000
   },
   {
     "id": "lh-ranch",
@@ -151,6 +193,310 @@
       "flatbed",
       "dry-van"
     ],
-    "desc": "Ranch roads, feed and cattle."
+    "desc": "Ranch roads, feed and cattle.",
+    "category": "Semi Truck",
+    "bodyType": "Tractor",
+    "drive": "6x4",
+    "seats": 2,
+    "payloadLb": 0,
+    "towCapacityLb": 80000
+  },
+  {
+    "id": "lh-semi-aero",
+    "name": "LH Aero Semi",
+    "category": "Semi Truck",
+    "bodyType": "Aero Tractor",
+    "cab": "Sleeper",
+    "hp": 515,
+    "torqueLbFt": 1850,
+    "engine": "LH-15 Diesel",
+    "transmission": "12-speed automated",
+    "price": 189000,
+    "level": 7,
+    "fuelGal": 230,
+    "wheelbaseIn": 232,
+    "weightLb": 19600,
+    "drive": "6x4",
+    "seats": 2,
+    "payloadLb": 0,
+    "towCapacityLb": 80000,
+    "trailers": [
+      "dry-van",
+      "refrigerated",
+      "flatbed"
+    ],
+    "desc": "Sleek interstate tractor with roof fairing."
+  },
+  {
+    "id": "lh-semi-classic",
+    "name": "LH Classic Semi",
+    "category": "Semi Truck",
+    "bodyType": "Classic Tractor",
+    "cab": "Sleeper",
+    "hp": 565,
+    "torqueLbFt": 2050,
+    "engine": "LH-16 Diesel",
+    "transmission": "18-speed manual",
+    "price": 215000,
+    "level": 9,
+    "fuelGal": 280,
+    "wheelbaseIn": 250,
+    "weightLb": 22100,
+    "drive": "6x4",
+    "seats": 2,
+    "payloadLb": 0,
+    "towCapacityLb": 85000,
+    "trailers": [
+      "dry-van",
+      "flatbed",
+      "livestock",
+      "tanker"
+    ],
+    "desc": "Long-hood classic with chrome stacks."
+  },
+  {
+    "id": "lh-pickup",
+    "name": "LH Lone Star Pickup",
+    "category": "Pickup Truck",
+    "bodyType": "Crew Cab Pickup",
+    "cab": "Crew Cab",
+    "hp": 475,
+    "torqueLbFt": 1050,
+    "engine": "LH-6.7 Diesel",
+    "transmission": "10-speed automatic",
+    "price": 72000,
+    "level": 1,
+    "fuelGal": 34,
+    "wheelbaseIn": 160,
+    "weightLb": 8200,
+    "drive": "4x4",
+    "seats": 5,
+    "payloadLb": 3200,
+    "towCapacityLb": 20000,
+    "trailers": [
+      "gooseneck-flatbed",
+      "enclosed-cargo",
+      "car-hauler",
+      "dump-trailer"
+    ],
+    "desc": "Texas crew-cab pickup for ranch and hot-shot work."
+  },
+  {
+    "id": "lh-pickup-dually",
+    "name": "LH Dually Pickup",
+    "category": "Pickup Truck",
+    "bodyType": "Dually Pickup",
+    "cab": "Crew Cab",
+    "hp": 500,
+    "torqueLbFt": 1200,
+    "engine": "LH-6.7 Diesel",
+    "transmission": "10-speed automatic",
+    "price": 88000,
+    "level": 3,
+    "fuelGal": 48,
+    "wheelbaseIn": 172,
+    "weightLb": 9400,
+    "drive": "4x4",
+    "seats": 5,
+    "payloadLb": 5500,
+    "towCapacityLb": 35000,
+    "trailers": [
+      "gooseneck-flatbed",
+      "livestock",
+      "flatbed",
+      "car-hauler",
+      "dump-trailer"
+    ],
+    "desc": "Dual rear wheels for heavy gooseneck hauling."
+  },
+  {
+    "id": "lh-box",
+    "name": "LH Box Truck",
+    "category": "Box Truck",
+    "bodyType": "Dry Box",
+    "cab": "Day Cab",
+    "hp": 330,
+    "torqueLbFt": 850,
+    "engine": "LH-7 Diesel",
+    "transmission": "8-speed automatic",
+    "price": 86000,
+    "level": 2,
+    "fuelGal": 55,
+    "wheelbaseIn": 190,
+    "weightLb": 12500,
+    "drive": "4x2",
+    "seats": 2,
+    "payloadLb": 10000,
+    "towCapacityLb": 7500,
+    "trailers": [
+      "enclosed-cargo"
+    ],
+    "desc": "26-foot moving and delivery box."
+  },
+  {
+    "id": "lh-box-reefer",
+    "name": "LH Reefer Box Truck",
+    "category": "Box Truck",
+    "bodyType": "Refrigerated Box",
+    "cab": "Day Cab",
+    "hp": 350,
+    "torqueLbFt": 900,
+    "engine": "LH-7 Diesel",
+    "transmission": "8-speed automatic",
+    "price": 104000,
+    "level": 4,
+    "fuelGal": 65,
+    "wheelbaseIn": 198,
+    "weightLb": 13800,
+    "drive": "4x2",
+    "seats": 2,
+    "payloadLb": 9500,
+    "towCapacityLb": 7500,
+    "trailers": [
+      "enclosed-cargo"
+    ],
+    "desc": "Cold-food delivery box with reefer unit."
+  },
+  {
+    "id": "lh-dump",
+    "name": "LH Dump Truck",
+    "category": "Dump Truck",
+    "bodyType": "Dump Body",
+    "cab": "Day Cab",
+    "hp": 455,
+    "torqueLbFt": 1650,
+    "engine": "LH-13 Diesel",
+    "transmission": "13-speed manual",
+    "price": 168000,
+    "level": 5,
+    "fuelGal": 100,
+    "wheelbaseIn": 210,
+    "weightLb": 28500,
+    "drive": "6x4",
+    "seats": 2,
+    "payloadLb": 36000,
+    "towCapacityLb": 20000,
+    "trailers": [
+      "dump-trailer"
+    ],
+    "desc": "Gravel, dirt and construction hauling."
+  },
+  {
+    "id": "lh-tow",
+    "name": "LH Tow Truck",
+    "category": "Tow Truck",
+    "bodyType": "Rollback Tow",
+    "cab": "Day Cab",
+    "hp": 360,
+    "torqueLbFt": 950,
+    "engine": "LH-7 Diesel",
+    "transmission": "8-speed automatic",
+    "price": 118000,
+    "level": 3,
+    "fuelGal": 60,
+    "wheelbaseIn": 196,
+    "weightLb": 14500,
+    "drive": "4x2",
+    "seats": 2,
+    "payloadLb": 12000,
+    "towCapacityLb": 16000,
+    "trailers": [
+      "car-hauler"
+    ],
+    "desc": "Rollback bed and wheel lift for roadside recovery."
+  },
+  {
+    "id": "lh-tow-heavy",
+    "name": "LH Heavy Tow Truck",
+    "category": "Tow Truck",
+    "bodyType": "Heavy Wrecker",
+    "cab": "Day Cab",
+    "hp": 565,
+    "torqueLbFt": 2050,
+    "engine": "LH-16 Diesel",
+    "transmission": "18-speed manual",
+    "price": 320000,
+    "level": 10,
+    "fuelGal": 180,
+    "wheelbaseIn": 260,
+    "weightLb": 42000,
+    "drive": "8x4",
+    "seats": 2,
+    "payloadLb": 25000,
+    "towCapacityLb": 80000,
+    "trailers": [
+      "heavy-equipment"
+    ],
+    "desc": "Rotator wrecker that recovers semis."
+  },
+  {
+    "id": "lh-cement",
+    "name": "LH Cement Mixer",
+    "category": "Cement Mixer",
+    "bodyType": "Mixer",
+    "cab": "Day Cab",
+    "hp": 455,
+    "torqueLbFt": 1650,
+    "engine": "LH-13 Diesel",
+    "transmission": "13-speed manual",
+    "price": 210000,
+    "level": 6,
+    "fuelGal": 90,
+    "wheelbaseIn": 230,
+    "weightLb": 32000,
+    "drive": "6x4",
+    "seats": 2,
+    "payloadLb": 40000,
+    "towCapacityLb": 0,
+    "trailers": [],
+    "desc": "Rotating drum for concrete jobs."
+  },
+  {
+    "id": "lh-garbage",
+    "name": "LH Garbage Truck",
+    "category": "Garbage Truck",
+    "bodyType": "Rear Loader",
+    "cab": "Day Cab",
+    "hp": 380,
+    "torqueLbFt": 1400,
+    "engine": "LH-11 Diesel",
+    "transmission": "10-speed automated",
+    "price": 240000,
+    "level": 5,
+    "fuelGal": 80,
+    "wheelbaseIn": 220,
+    "weightLb": 34000,
+    "drive": "6x4",
+    "seats": 3,
+    "payloadLb": 28000,
+    "towCapacityLb": 0,
+    "trailers": [],
+    "desc": "City refuse routes and compactor body."
+  },
+  {
+    "id": "lh-utility",
+    "name": "LH Utility Truck",
+    "category": "Utility Truck",
+    "bodyType": "Service Body",
+    "cab": "Crew Cab",
+    "hp": 430,
+    "torqueLbFt": 1000,
+    "engine": "LH-6.7 Diesel",
+    "transmission": "10-speed automatic",
+    "price": 96000,
+    "level": 2,
+    "fuelGal": 45,
+    "wheelbaseIn": 176,
+    "weightLb": 11500,
+    "drive": "4x4",
+    "seats": 5,
+    "payloadLb": 6000,
+    "towCapacityLb": 15000,
+    "trailers": [
+      "enclosed-cargo",
+      "dump-trailer",
+      "car-hauler"
+    ],
+    "desc": "Service body, toolboxes and small crane."
   }
 ]
