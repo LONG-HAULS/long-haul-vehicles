@@ -1,0 +1,91 @@
+{
+  "engines": [
+    {
+      "id": "lh11",
+      "name": "LH-11 Diesel",
+      "hp": 380
+    },
+    {
+      "id": "lh13",
+      "name": "LH-13 Diesel",
+      "hp": 455
+    },
+    {
+      "id": "lh15",
+      "name": "LH-15 Diesel",
+      "hp": 505
+    },
+    {
+      "id": "lh16",
+      "name": "LH-16 Diesel",
+      "hp": 605
+    }
+  ],
+  "transmissions": [
+    {
+      "id": "auto10",
+      "name": "10-speed automated"
+    },
+    {
+      "id": "auto12",
+      "name": "12-speed automated"
+    },
+    {
+      "id": "man13",
+      "name": "13-speed manual"
+    },
+    {
+      "id": "man18",
+      "name": "18-speed manual"
+    }
+  ],
+  "wheels": [
+    {
+      "id": "steel",
+      "name": "Steel wheels",
+      "price": 0
+    },
+    {
+      "id": "aluminum",
+      "name": "Polished aluminum",
+      "price": 2400
+    },
+    {
+      "id": "blackout",
+      "name": "Blackout wheels",
+      "price": 2800
+    },
+    {
+      "id": "chrome",
+      "name": "Chrome wheels",
+      "price": 3600
+    }
+  ],
+  "accessories": [
+    {
+      "id": "lightbar",
+      "name": "Roof light bar",
+      "price": 900
+    },
+    {
+      "id": "bullbar",
+      "name": "Bull bar",
+      "price": 1400
+    },
+    {
+      "id": "stacks",
+      "name": "Chrome stacks",
+      "price": 1800
+    },
+    {
+      "id": "mudflaps",
+      "name": "Texas mud flaps",
+      "price": 250
+    },
+    {
+      "id": "horn",
+      "name": "Train horn",
+      "price": 650
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+import trucks from '../data/trucks.json' with {type:'json'};
+import trailers from '../data/trailers.json' with {type:'json'};
+import paints from '../data/paints.json' with {type:'json'};
+import parts from '../data/parts.json' with {type:'json'};
+export {trucks,trailers,paints,parts};
+export const truckById=id=>trucks.find(t=>t.id===id)||null;
+export const trailerById=id=>trailers.find(t=>t.id===id)||null;
+export const compatible=(truckId,trailerId)=>{const t=truckById(truckId);return !!t&&t.trailers.includes(trailerId)};
+export const unlocked=(item,level)=>level>=item.level;
+export const filterTrucks=({cab,trailer,maxPrice}={})=>trucks.filter(t=>(!cab||t.cab===cab)&&(!trailer||t.trailers.includes(trailer))&&(!maxPrice||t.price<=maxPrice));

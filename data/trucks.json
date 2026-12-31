@@ -1,0 +1,156 @@
+[
+  {
+    "id": "lh-day",
+    "name": "LH Day Runner",
+    "cab": "Day Cab",
+    "hp": 455,
+    "torqueLbFt": 1650,
+    "engine": "LH-13 Diesel",
+    "transmission": "12-speed automated",
+    "price": 118000,
+    "level": 1,
+    "fuelGal": 120,
+    "wheelbaseIn": 178,
+    "weightLb": 16800,
+    "trailers": [
+      "dry-van",
+      "tanker",
+      "flatbed"
+    ],
+    "desc": "Light, quick city and regional work."
+  },
+  {
+    "id": "lh-sleeper",
+    "name": "LH Long Sleeper",
+    "cab": "Sleeper",
+    "hp": 505,
+    "torqueLbFt": 1850,
+    "engine": "LH-15 Diesel",
+    "transmission": "12-speed automated",
+    "price": 168000,
+    "level": 3,
+    "fuelGal": 240,
+    "wheelbaseIn": 228,
+    "weightLb": 19800,
+    "trailers": [
+      "dry-van",
+      "refrigerated",
+      "flatbed"
+    ],
+    "desc": "Cross-country comfort, cold cargo."
+  },
+  {
+    "id": "lh-flat",
+    "name": "LH Flatbed Pro",
+    "cab": "Sleeper",
+    "hp": 525,
+    "torqueLbFt": 1950,
+    "engine": "LH-15 Diesel",
+    "transmission": "18-speed manual",
+    "price": 182000,
+    "level": 5,
+    "fuelGal": 220,
+    "wheelbaseIn": 236,
+    "weightLb": 20400,
+    "trailers": [
+      "flatbed",
+      "heavy-equipment"
+    ],
+    "desc": "Steel, lumber and machinery."
+  },
+  {
+    "id": "lh-tank",
+    "name": "LH Tanker",
+    "cab": "Day Cab",
+    "hp": 475,
+    "torqueLbFt": 1750,
+    "engine": "LH-13 Diesel",
+    "transmission": "12-speed automated",
+    "price": 142000,
+    "level": 4,
+    "fuelGal": 180,
+    "wheelbaseIn": 196,
+    "weightLb": 18200,
+    "trailers": [
+      "tanker",
+      "dry-van"
+    ],
+    "desc": "Fuel and liquid bulk."
+  },
+  {
+    "id": "lh-stock",
+    "name": "LH Livestock",
+    "cab": "Sleeper",
+    "hp": 495,
+    "torqueLbFt": 1800,
+    "engine": "LH-15 Diesel",
+    "transmission": "18-speed manual",
+    "price": 176000,
+    "level": 6,
+    "fuelGal": 260,
+    "wheelbaseIn": 244,
+    "weightLb": 20100,
+    "trailers": [
+      "livestock",
+      "dry-van"
+    ],
+    "desc": "Cattle hauling, Texas style."
+  },
+  {
+    "id": "lh-heavy",
+    "name": "LH Heavy Haul",
+    "cab": "Sleeper",
+    "hp": 605,
+    "torqueLbFt": 2250,
+    "engine": "LH-16 Diesel",
+    "transmission": "18-speed manual",
+    "price": 248000,
+    "level": 10,
+    "fuelGal": 300,
+    "wheelbaseIn": 252,
+    "weightLb": 23400,
+    "trailers": [
+      "heavy-equipment",
+      "flatbed"
+    ],
+    "desc": "Excavators and oversize loads."
+  },
+  {
+    "id": "lh-city",
+    "name": "LH City Mover",
+    "cab": "Day Cab",
+    "hp": 380,
+    "torqueLbFt": 1400,
+    "engine": "LH-11 Diesel",
+    "transmission": "10-speed automated",
+    "price": 94000,
+    "level": 1,
+    "fuelGal": 90,
+    "wheelbaseIn": 158,
+    "weightLb": 14900,
+    "trailers": [
+      "dry-van"
+    ],
+    "desc": "Tight docks and city delivery."
+  },
+  {
+    "id": "lh-ranch",
+    "name": "LH Ranch Hand",
+    "cab": "Day Cab",
+    "hp": 430,
+    "torqueLbFt": 1550,
+    "engine": "LH-13 Diesel",
+    "transmission": "13-speed manual",
+    "price": 109000,
+    "level": 2,
+    "fuelGal": 140,
+    "wheelbaseIn": 186,
+    "weightLb": 17100,
+    "trailers": [
+      "livestock",
+      "flatbed",
+      "dry-van"
+    ],
+    "desc": "Ranch roads, feed and cattle."
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "id": "tanker",
+  "name": "Tanker 7000gal",
+  "units": "meters",
+  "parts": [
+    {
+      "name": "body",
+      "shape": "cylinder",
+      "size": [
+        2.6,
+        2.8,
+        12.8016
+      ],
+      "pos": [
+        0,
+        2.1,
+        0
+      ],
+      "material": "trailer"
+    },
+    {
+      "name": "landingGear",
+      "shape": "box",
+      "size": [
+        2.2,
+        1.1,
+        0.15
+      ],
+      "pos": [
+        0,
+        0.55,
+        4.4008
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "wheel0",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        -1.05,
+        0.53,
+        -5.0008
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel1",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        1.05,
+        0.53,
+        -5.0008
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel2",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        -1.05,
+        0.53,
+        -3.7008
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel3",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        1.05,
+        0.53,
+        -3.7008
+      ],
+      "material": "tire"
+    }
+  ]
+}

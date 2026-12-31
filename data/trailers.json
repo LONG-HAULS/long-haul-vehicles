@@ -1,0 +1,56 @@
+[
+  {
+    "id": "dry-van",
+    "name": "Dry Van 53ft",
+    "cargo": "General freight",
+    "lengthFt": 53,
+    "capacityLb": 45000,
+    "price": 42000,
+    "level": 1
+  },
+  {
+    "id": "refrigerated",
+    "name": "Refrigerated 53ft",
+    "cargo": "Cold food",
+    "lengthFt": 53,
+    "capacityLb": 43000,
+    "price": 68000,
+    "level": 3
+  },
+  {
+    "id": "flatbed",
+    "name": "Flatbed 48ft",
+    "cargo": "Steel / lumber",
+    "lengthFt": 48,
+    "capacityLb": 48000,
+    "price": 38000,
+    "level": 2
+  },
+  {
+    "id": "tanker",
+    "name": "Tanker 7000gal",
+    "cargo": "Fuel / liquid",
+    "lengthFt": 42,
+    "capacityLb": 46000,
+    "price": 92000,
+    "level": 4
+  },
+  {
+    "id": "livestock",
+    "name": "Livestock Pot 53ft",
+    "cargo": "Cattle",
+    "lengthFt": 53,
+    "capacityLb": 44000,
+    "price": 76000,
+    "level": 6
+  },
+  {
+    "id": "heavy-equipment",
+    "name": "Lowboy Heavy Equipment",
+    "cargo": "Excavators / oversize",
+    "lengthFt": 53,
+    "capacityLb": 80000,
+    "price": 118000,
+    "level": 10
+  }
+]

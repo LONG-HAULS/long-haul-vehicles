@@ -1,0 +1,15 @@
+import assert from 'node:assert';import fs from 'node:fs';
+import {trucks,trailers,paints,parts,truckById,compatible,filterTrucks,unlocked} from '../src/catalog.js';
+import {validateCatalog} from '../src/validate.js';import {buildModel} from '../src/model.js';
+let n=0;const t=(name,fn)=>{fn();n++;console.log('ok',name)};
+t('8 trucks 6 trailers',()=>{assert.equal(trucks.length,8);assert.equal(trailers.length,6)});
+t('catalog valid',()=>assert.deepEqual(validateCatalog(trucks,trailers),[]));
+t('game lobby trucks present',()=>{for(const id of ['lh-day','lh-sleeper','lh-flat','lh-tank','lh-stock','lh-heavy'])assert.ok(truckById(id),id)});
+t('compatibility',()=>{assert.ok(compatible('lh-heavy','heavy-equipment'));assert.ok(!compatible('lh-city','tanker'))});
+t('filters',()=>{assert.ok(filterTrucks({cab:'Day Cab'}).every(x=>x.cab==='Day Cab'));assert.ok(filterTrucks({trailer:'livestock'}).length>=2)});
+t('unlocks',()=>{assert.ok(unlocked(truckById('lh-day'),1));assert.ok(!unlocked(truckById('lh-heavy'),1))});
+t('paints and parts',()=>{assert.equal(paints.length,8);assert.ok(parts.engines.length>=4&&parts.wheels.length>=4)});
+t('model files for every vehicle',()=>{for(const v of trucks)assert.ok(fs.existsSync(new URL(`../models/trucks/${v.id}.json`,import.meta.url)));for(const v of trailers)assert.ok(fs.existsSync(new URL(`../models/trailers/${v.id}.json`,import.meta.url)))});
+t('procedural build',()=>{const spec=JSON.parse(fs.readFileSync(new URL('../models/trucks/lh-sleeper.json',import.meta.url)));const meshes=buildModel(spec,{createBox:o=>({...o}),createCylinder:o=>({...o})});assert.ok(meshes.length>=12);assert.ok(meshes.some(m=>m.name==='sleeper'))});
+t('no licensed brands',()=>{const s=JSON.stringify({trucks,trailers}).toLowerCase();for(const b of ['peterbilt','kenworth','freightliner','volvo','mack','international'])assert.ok(!s.includes(b),b)});
+console.log(n+' tests passed');

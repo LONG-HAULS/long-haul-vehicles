@@ -1,0 +1,42 @@
+[
+  {
+    "id": "lone-star-blue",
+    "name": "Lone Star Blue",
+    "hex": "#1d4ed8"
+  },
+  {
+    "id": "texas-red",
+    "name": "Texas Red",
+    "hex": "#b91c1c"
+  },
+  {
+    "id": "midnight-black",
+    "name": "Midnight Black",
+    "hex": "#111827"
+  },
+  {
+    "id": "pearl-white",
+    "name": "Pearl White",
+    "hex": "#f8fafc"
+  },
+  {
+    "id": "sunset-orange",
+    "name": "Sunset Orange",
+    "hex": "#ea580c"
+  },
+  {
+    "id": "desert-sand",
+    "name": "Desert Sand",
+    "hex": "#d6b25e"
+  },
+  {
+    "id": "forest-green",
+    "name": "Forest Green",
+    "hex": "#166534"
+  },
+  {
+    "id": "chrome-silver",
+    "name": "Chrome Silver",
+    "hex": "#c0c6ce"
+  }
+]

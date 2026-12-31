@@ -1,0 +1,85 @@
+{
+  "id": "livestock",
+  "name": "Livestock Pot 53ft",
+  "units": "meters",
+  "parts": [
+    {
+      "name": "body",
+      "shape": "box",
+      "size": [
+        2.6,
+        2.8,
+        16.154400000000003
+      ],
+      "pos": [
+        0,
+        2.1,
+        0
+      ],
+      "material": "trailer"
+    },
+    {
+      "name": "landingGear",
+      "shape": "box",
+      "size": [
+        2.2,
+        1.1,
+        0.15
+      ],
+      "pos": [
+        0,
+        0.55,
+        6.077200000000001
+      ],
+      "material": "frame"
+    },
+    {
+      "name": "wheel0",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        -1.05,
+        0.53,
+        -6.677200000000001
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel1",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        1.05,
+        0.53,
+        -6.677200000000001
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel2",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        -1.05,
+        0.53,
+        -5.377200000000001
+      ],
+      "material": "tire"
+    },
+    {
+      "name": "wheel3",
+      "shape": "cylinder",
+      "radius": 0.53,
+      "width": 0.4,
+      "pos": [
+        1.05,
+        0.53,
+        -5.377200000000001
+      ],
+      "material": "tire"
+    }
+  ]
+}
