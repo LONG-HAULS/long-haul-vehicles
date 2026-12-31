@@ -1,0 +1,44 @@
+name: Extract upload temp
+on:
+  push:
+    paths:
+      - 'long-haul-vehicles.zip'
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract archive, keep CI, verify GLB
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/extract
+          unzip -o long-haul-vehicles.zip -d /tmp/extract
+          src=/tmp/extract
+          count=$(find /tmp/extract -mindepth 1 -maxdepth 1 ! -name '__MACOSX' | wc -l)
+          if [ "$count" -eq 1 ]; then
+            only=$(find /tmp/extract -mindepth 1 -maxdepth 1 ! -name '__MACOSX')
+            if [ -d "$only/models" ] || [ -f "$only/package.json" ] || [ -d "$only/.github" ]; then src="$only"; fi
+          fi
+          echo "Source: $src"
+          find "$src" -maxdepth 3 | sort | head -n 200
+          cp .github/workflows/ci.yml /tmp/ci.yml.bak || true
+          rm -f long-haul-vehicles.zip
+          rsync -a --exclude '.git/' --exclude '__MACOSX/' --exclude '.DS_Store' --exclude 'long-haul-vehicles.zip' "$src"/ ./
+          if [ -f /tmp/ci.yml.bak ]; then mkdir -p .github/workflows; cp /tmp/ci.yml.bak .github/workflows/ci.yml; fi
+          rm -f long-haul-vehicles.zip
+          if [ ! -d models/glb ]; then
+            mkdir -p models/glb
+            find models -type f -name '*.glb' ! -path 'models/glb/*' -exec cp -n {} models/glb/ \;
+          fi
+          echo 'models/glb GLB count:'
+          find models/glb -maxdepth 1 -type f -name '*.glb' | wc -l
+          ls -1 models/glb
+          test -f .github/workflows/ci.yml
+          test ! -e long-haul-vehicles.zip
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git status --short
+          if git diff --cached --quiet; then echo 'No changes'; else git commit -m 'Extract uploaded archive (30 GLB models)'; git push; fi
