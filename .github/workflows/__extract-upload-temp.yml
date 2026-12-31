@@ -1,8 +1,6 @@
 name: Extract upload
 on:
   workflow_dispatch:
-  push:
-    paths: ["long-haul-vehicles.zip"]
 permissions:
   contents: write
 jobs:
@@ -19,25 +17,17 @@ jobs:
           rm -rf /tmp/extracted/__MACOSX
           find /tmp/extracted -print | sort
           src=/tmp/extracted
-          count=$(find /tmp/extracted -mindepth 1 -maxdepth 1 | wc -l)
-          if [ "$count" -eq 1 ]; then
-            only=$(find /tmp/extracted -mindepth 1 -maxdepth 1)
-            if [ -d "$only" ]; then src="$only"; fi
-          fi
-          echo "Source: $src"
-          rm -rf "$src/.git"
+          echo "CI_YML_BEGIN"
+          cat "$src/.github/workflows/ci.yml"
+          echo "CI_YML_END"
+          rm -rf "$src/.git" "$src/.github/workflows"
           rm -f README.md
           cp -a "$src"/. .
-          rm -f long-haul-vehicles.zip .github/workflows/__extract-upload-temp.yml
+          rm -f long-haul-vehicles.zip
           find . -name .DS_Store -not -path './.git/*' -print -delete
           test ! -e long-haul-vehicles.zip
-          test -f .github/workflows/ci.yml
-          echo "Kept CI workflow:"
-          ls -l .github/workflows/
           echo "GLB files:"
-          glb_count=$(find . -path ./.git -prune -o -type f -iname '*.glb' -print | wc -l)
-          echo "GLB count: $glb_count"
-          find . -path ./.git -prune -o -type f -iname '*.glb' -print | sort | while IFS= read -r glb; do
+          find . -type f -iname '*.glb' -not -path './.git/*' -print | sort | while IFS= read -r glb; do
             magic=$(head -c 4 "$glb")
             echo "$glb magic=$magic size=$(stat -c %s "$glb")"
             test "$magic" = "glTF"
