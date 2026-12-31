@@ -17,7 +17,7 @@ jobs:
           mkdir -p /tmp/extracted
           unzip -q long-haul-vehicles.zip -d /tmp/extracted
           rm -rf /tmp/extracted/__MACOSX
-          find /tmp/extracted -maxdepth 3 -print | sort
+          find /tmp/extracted -print | sort
           src=/tmp/extracted
           count=$(find /tmp/extracted -mindepth 1 -maxdepth 1 | wc -l)
           if [ "$count" -eq 1 ]; then
@@ -29,7 +29,19 @@ jobs:
           rm -f README.md
           cp -a "$src"/. .
           rm -f long-haul-vehicles.zip .github/workflows/__extract-upload-temp.yml
-          find . -path ./.git -prune -o -name .DS_Store -print -delete
+          find . -name .DS_Store -not -path './.git/*' -print -delete
+          test ! -e long-haul-vehicles.zip
+          test -f .github/workflows/ci.yml
+          echo "Kept CI workflow:"
+          ls -l .github/workflows/
+          echo "GLB files:"
+          glb_count=$(find . -path ./.git -prune -o -type f -iname '*.glb' -print | wc -l)
+          echo "GLB count: $glb_count"
+          find . -path ./.git -prune -o -type f -iname '*.glb' -print | sort | while IFS= read -r glb; do
+            magic=$(head -c 4 "$glb")
+            echo "$glb magic=$magic size=$(stat -c %s "$glb")"
+            test "$magic" = "glTF"
+          done
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
